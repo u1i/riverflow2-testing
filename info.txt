@@ -1,0 +1,20 @@
+🚀 Excited to partner with Sourceful to launch Riverflow 2.0 on OpenRouter.
+
+Fast + Pro image models are designed for more reliable visual generation. The models uses multi step reasoning iterations to improve accuracy and prompt adherence!
+
+✨ The models are also launching with two new features:
+
+• 🔤 Font control — render text using specific Google Fonts
+• 🔍 Reference-based super resolution — upscale products while preserving label details
+
+You can read about how to use the new features in the docs here:
+
+https://lnkd.in/eEj3dnRb
+
+The models are available at
+
+https://openrouter.ai/sourceful/riverflow-v2-pro
+
+https://openrouter.ai/sourceful/riverflow-v2-fast
+
+https://openrouter.ai/docs/guides/overview/multimodal/image-generation#super-resolution-references-sourceful-only
