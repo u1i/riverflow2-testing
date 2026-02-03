@@ -4,8 +4,9 @@
 *.woff
 *.woff2
 
-# Generated images (can be regenerated)
-generated_image_*.png
+# Generated images (can be regenerated) - but keep the one for README
+*.png
+!generated_image_1.png
 
 # Python virtual environment
 bin/
